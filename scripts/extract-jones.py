@@ -3,6 +3,8 @@
 #
 #   python scripts/extract-jones.py epidemics BOOK.SECTION > out.yaml
 #       Constitution 1 = 1.1   2 = 1.2   3 = 1.3   4 = 3.2
+#   python scripts/extract-jones.py epidemics BOOK.SECTION CASE > out.yaml
+#       one case history: Epid. III first series = 3.1 (cases 1-12)
 #   python scripts/extract-jones.py awp FIRST-LAST > out.yaml
 #       Airs = 3-6   Waters = 7-9   Seasons = 10-11
 import sys, urllib.request, xml.etree.ElementTree as ET
@@ -10,6 +12,7 @@ import sys, urllib.request, xml.etree.ElementTree as ET
 WORKS = {"epidemics": "tlg006", "awp": "tlg002"}
 T = "{http://www.tei-c.org/ns/1.0}"
 work, ref = sys.argv[1], sys.argv[2]
+case = sys.argv[3] if len(sys.argv) > 3 else None
 tlg = WORKS[work]
 URL = ("https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/"
        f"master/data/tlg0627/{tlg}/tlg0627.{tlg}.perseus-eng4.xml")
@@ -22,6 +25,10 @@ if work == "epidemics":
     book, section = ref.split(".")
     sec = body.find(f".//{T}div[@n='{book}']/{T}div[@n='{section}']")
     chapters = sec.findall(f"{T}div")
+    if case:
+        # Case-history sections (Epid. I 1.4, III 3.1 and 3.3): each
+        # subsection is one case, printed as a single passage.
+        chapters = [d for d in chapters if d.get("n") == case]
 else:
     # AWP has no books: chapters are the top-level sections.
     first, last = (int(x) for x in ref.split("-"))
@@ -43,10 +50,18 @@ DASH_FIXES = {
     ("1", "23"): [("prescriberfor", "prescriber—for")],
     ("3", "8"): [("childrenall", "children—all"), ("pubertyand", "puberty—and")],
 }
+# The same for the case histories, keyed by (BOOK.SECTION, case number), since
+# case numbers overlap the constitutions' chapter numbers. Checked against the
+# reader for all twelve cases of Epid. III's first series (3.1); only Case VII
+# was affected ("nostrils--she could not swallow--stools").
+CASE_DASH_FIXES = {
+    ("3.1", "7"): [("nostrilsshe", "nostrils—she"), ("swallowstools", "swallow—stools")],
+}
 
 def fix_dashes(chapter, para):
     book = ref.split(".")[0] if work == "epidemics" else None
-    for wrong, right in DASH_FIXES.get((book, chapter), []):
+    fixes = CASE_DASH_FIXES.get((ref, chapter), []) if case else DASH_FIXES.get((book, chapter), [])
+    for wrong, right in fixes:
         para = para.replace(wrong, right)
     return para
 

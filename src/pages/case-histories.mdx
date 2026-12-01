@@ -1,0 +1,337 @@
+---
+layout: ../layouts/ScholarlyLayout.astro
+title: Case Histories
+---
+
+<p class="eyebrow">Research · Case histories</p>
+
+# Case Histories: *Epidemics* III, First Series
+
+<p class="lede">How the twelve cases that open <em>Epidemics</em> III are annotated, and what they show when read together.</p>
+
+[PLACEHOLDER: preliminary annotation and analysis drafted by Claude (30 November 2026), not yet reviewed by the author. The scheme, the marks on the twelve case pages, the case records and the analysis below all need checking.]
+
+<nav class="page-toc" aria-label="On this page">
+  <p class="page-toc__label">On this page</p>
+  <ul class="page-toc__plain">
+    <li><a href="#1-the-twelve-cases">1. The twelve cases</a></li>
+    <li><a href="#2-choosing-a-method">2. Choosing a method</a></li>
+    <li><a href="#3-the-highlighting">3. The highlighting</a></li>
+    <li><a href="#4-the-case-record">4. The case record</a></li>
+    <li><a href="#5-results">5. Results</a></li>
+    <li><a href="#6-what-this-tells-us">6. What this tells us</a></li>
+    <li><a href="#7-limits-and-next-steps">7. Limits and next steps</a></li>
+  </ul>
+</nav>
+
+## 1. The twelve cases
+
+*Epidemics* III opens with twelve case histories (Jones’s section 1), before
+its constitution ([Constitution 4](/sources/hippocratic-corpus/epidemics/constitution-4),
+Epid. III 2–16). These are the twelve cases on which Charles Lichtenthaeler wrote
+his commentary, *Neuer Kommentar zu den ersten zwölf Krankengeschichten im III.
+Epidemienbuch des Hippokrates* (1994), arguing that case histories like them lie
+behind the rules of *Prognostic*. Each case has its own page, with Jones’s
+translation (extracted by script from the Perseus TEI, as for the
+constitutions), highlighting, a short synopsis and a case record:
+
+<ol class="corpus-toc" style="list-style: upper-roman;">
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-1">Pythion</a>, by the temple of Earth</li>
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-2">Hermocrates</a>, by the new wall</li>
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-3">The man in the garden of Delearces</a></li>
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-4">Philistes</a>, in Thasos</li>
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-5">Chaerion</a>, in the house of Demaenetus</li>
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-6">The daughter of Euryanax</a></li>
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-7">The woman with angina</a>, in the house of Aristion</li>
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-8">The youth by the Liars’ Market</a></li>
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-9">The woman who lodged with Tisamenus</a></li>
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-10">A woman of the house of Pantimides</a></li>
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-11">The wife of Hicetas</a></li>
+  <li><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-12">A woman by the Liars’ Market</a></li>
+</ol>
+
+## 2. Choosing a method
+
+The annotation has to serve the working question of [Findings](/findings): do
+the *Epidemics* records look like AWP’s environmental theory applied, or like
+the observation such a theory could be built from? It also has to serve the
+second relationship in Findings 1.2: how an individual case sits inside the
+picture of the year that its constitution draws. Six criteria follow from
+that and from how the rest of the site works:
+
+1. **Bears on the question.** The annotation should pick out the things the
+   two hypotheses disagree about, not just describe the illness.
+2. **Reproducible.** The rules should be mechanical enough that another reader
+   applying them would mark the same words.
+3. **Consistent with the site.** Where a category means the same thing as on
+   the constitution pages, it should look the same.
+4. **Works in English.** The reading is done in Jones’s translation, with the
+   Greek only spot-checked.
+5. **Uses texts already on the site.** No comparison with a text that isn’t
+   here yet.
+6. **In scope.** No retrospective diagnosis, and no spreadsheet coding of
+   every sign.
+
+Four ways of annotating the cases were considered:
+
+<div class="table-scroll">
+<table class="claims-table">
+  <caption>Annotation methods considered, against the six criteria</caption>
+  <thead>
+    <tr><th scope="col">Method</th><th scope="col">What it marks</th><th scope="col">Against the criteria</th><th scope="col">Decision</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">A</th><td>Body systems, with the key used on the constitution pages (digestive, head, respiratory…)</td><td>Consistent and simple (3–5). But nearly every clause of a case is a sign in some body system, so almost the whole text would be coloured, and the result says what the illness was, not how the record relates to any theory (fails 1).</td><td>Not used</td></tr>
+    <tr><th scope="row">B</th><td>Prognostic signs: each sign marked favourable or unfavourable by the rules of <em>Prognostic</em></td><td>Bears directly on Lichtenthaeler’s thesis (1). But Jones’s translation of <em>Prognostic</em> is not on the site, or in the Perseus TEI files the site uses (fails 5), and it would read the cases through a theory before recording what they say.</td><td>Deferred: the next step (7)</td></tr>
+    <tr><th scope="row">C</th><td>Narrative structure: opening, day-by-day course, crisis, outcome, closing summary (Lloyd’s reading of each sign “in its collocation”)</td><td>Reproducible (2, 4). Only partly bears on the question (1).</td><td>Kept as two fields of the case record</td></tr>
+    <tr><th scope="row">D</th><td>The variables the hypotheses turn on: the environmental and personal variables AWP and Epid. I 23 name (season, weather, place, the patient, what came before), and the <em>Epidemics</em>’ own theory of crises (exacerbations, crises, relapses, deaths, by day), tested against the rules in Epid. I 26 and the picture in Constitution 4</td><td>Meets all six. Every category is either a fixed list of words or a phrase defined by a rule; it tests the cases against texts already on the site; it leaves the signs themselves unmarked.</td><td><strong>Chosen</strong></td></tr>
+  </tbody>
+</table>
+</div>
+
+Method D has two layers. The **highlighting** marks the words in the text, so
+a reader can see at a glance how little of each case is about anything but
+the signs. The **case record** fills in the same fourteen fields for every case,
+so the cases can be compared with each other and with the rules.
+
+## 3. The highlighting
+
+Six categories, in this order on every case page. Two are lexical (every
+occurrence of a word is marked); three are phrases picked out by a rule; one
+is a check that turned out empty.
+
+<div class="table-scroll">
+<table class="claims-table">
+  <caption>The key for the case pages, with the rule for each category</caption>
+  <thead>
+    <tr><th scope="col">Category</th><th scope="col">Rule</th><th scope="col">Examples</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row"><strong>Season or weather</strong></th><td>Any season, star date, wind, rain, heat or cold of the air, or water. Bold, as on the constitution pages, so that the two can be read side by side. Cold and heat of the patient’s body do not count.</td><td>None in any of the twelve cases</td></tr>
+    <tr><th scope="row"><mark class="hl hl--patient">Patient</mark></th><td>The words the writer uses to identify the patient: name, relation to someone else, a designation, and a stated age.</td><td>“Pythion”; “The maiden daughter of Euryanax”; “Age about seventeen”</td></tr>
+    <tr><th scope="row"><mark class="hl hl--setting">Setting</mark></th><td>Where the patient lived or lay sick: a city, a landmark, a house or a lodging. A household the patient belongs to counts as Patient instead.</td><td>“in Thasos”; “who lay sick by the Liars’ Market”</td></tr>
+    <tr><th scope="row"><mark class="hl hl--antecedent">Antecedent</mark></th><td>Anything the text says came before the fever and may bear on it: a stated cause, an earlier complaint, a recent birth or miscarriage, a family tendency. Not the first symptoms of the illness itself.</td><td>“after drinking”; “after a miscarriage”; “From some exciting cause”</td></tr>
+    <tr><th scope="row"><mark class="hl hl--exacerbation">Exacerbation</mark></th><td>Every occurrence of Jones’s word “exacerbation” (Greek παροξύνω). Other words for worsening (“grew worse”, “The pains greater”) are not marked.</td><td>“General exacerbation”</td></tr>
+    <tr><th scope="row"><mark class="hl hl--course">Crisis, relapse, intermission, death</mark></th><td>Every occurrence of <em>crisis</em>, <em>relapse(d)</em>, <em>intermission</em>, <em>death</em> and <em>died</em>, including backward references (“After the crisis”). A day without fever that the text doesn’t call a crisis is not marked, but is recorded as an implied crisis in the case record.</td><td>“A fresh crisis”; “Relapse”; “Death”</td></tr>
+  </tbody>
+</table>
+</div>
+
+Everything else, which is the signs (urine, stools, sweat, sleep, mind,
+thirst, the extremities, the hypochondrium), is left unmarked on purpose.
+The lexical categories were generated by script, and every mark was checked
+against the text the same way the site checks the author’s annotations. The
+colours are reused from the author’s palette on the other pages and can be
+changed.
+
+## 4. The case record
+
+Each case page ends with a table of the same fourteen fields, filled in by
+these rules. Quotations in the records were checked by script against
+Jones’s text.
+
+1. **Patient**: sex, age if stated, and how the patient is identified (by name, relation, place or disease).
+2. **Setting**: the place as the text gives it; whether a city is named.
+3. **Season or weather**: anything about the season or the air. (“None stated” in all twelve.)
+4. **Antecedent**: what came before the fever, and who gives it as a cause: the writer, or others (“They said”).
+5. **Disease named**: whether the text names a disease, as opposed to listing signs.
+6. **Days recorded**: the day numbers the text gives.
+7. **Exacerbations**: the days on which the text uses “exacerbation”.
+8. **Crises**: explicit (the word “crisis”) or implied (a day without fever that a later “fresh crisis” or a back-reference shows was a crisis).
+9. **Relapses and intermissions**: by day.
+10. **Outcome**: recovery or death, and the day.
+11. **Treatment or judgement**: any treatment, or any judgement the writer makes about the case.
+12. **Retrospective summary**: any sentence that sums up the whole illness (“throughout”, “the whole time”, “In this case”), which shows that the case was written up after the outcome was known.
+13. **Epid. I 26 (critical days)**: whether each dated crisis and death falls on one of the days that [Epid. I 26](/sources/hippocratic-corpus/epidemics/constitution-3#ch-26) lists, and whether the parity rule (“When the exacerbations are on even days, the crises are on even days”) holds. Deaths are tested too, since Epid. I 26 counts crises “resulting in recovery, or death”.
+14. **Constitution 4**: what in Constitution 4 the case agrees with or contradicts, by chapter.
+
+## 5. Results
+
+<div class="table-scroll">
+<table class="claims-table case-summary-table">
+  <caption>The twelve cases at a glance (from the case records)</caption>
+  <thead>
+    <tr><th scope="col">Case</th><th scope="col">Patient</th><th scope="col">Setting</th><th scope="col">Antecedent</th><th scope="col">Exacerbations (days)</th><th scope="col">Crises (days)</th><th scope="col">Relapse (day)</th><th scope="col">Outcome (day)</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-1">I</a></th><td>Man, named</td><td>Landmark</td><td>None</td><td class="n">2, 5, 8</td><td class="n">10</td><td class="n">None</td><td>Recovery (10)</td></tr>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-2">II</a></th><td>Man, named</td><td>Landmark</td><td>None</td><td class="n">6</td><td class="n">14 (implied), 20</td><td class="n">~17</td><td>Death (27)</td></tr>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-3">III</a></th><td>Man, by place</td><td>Garden</td><td>Long headache; “some exciting cause”</td><td class="n">None</td><td class="n">11 (implied), 40</td><td class="n">14</td><td>Recovery (40)</td></tr>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-4">IV</a></th><td>Man, named</td><td>Thasos</td><td>Long headache; heavy drinking</td><td class="n">4</td><td class="n">None</td><td class="n">None</td><td>Death (5)</td></tr>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-5">V</a></th><td>Man, named</td><td>House</td><td>Drinking</td><td class="n">5</td><td class="n">7, 17, 20</td><td class="n">9</td><td>Recovery (20)</td></tr>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-6">VI</a></th><td>Girl, by father</td><td>None</td><td>Grapes (others’ word); family consumption</td><td class="n">None</td><td class="n">6</td><td class="n">12</td><td>Death (18 or 19)</td></tr>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-7">VII</a></th><td>Woman, by disease</td><td>House</td><td>None</td><td class="n">4</td><td class="n">None</td><td class="n">None</td><td>Death (5)</td></tr>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-8">VIII</a></th><td>Youth (~20)</td><td>Landmark</td><td>Unaccustomed exertion</td><td class="n">2</td><td class="n">None</td><td class="n">None</td><td>Death (7)</td></tr>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-9">IX</a></th><td>Woman, by lodging</td><td>Lodging</td><td>None</td><td class="n">None</td><td class="n">None</td><td class="n">None</td><td>Death (day not given)</td></tr>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-10">X</a></th><td>Woman, by household</td><td>None</td><td>Miscarriage</td><td class="n">None</td><td class="n">None</td><td class="n">None</td><td>Death (7)</td></tr>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-11">XI</a></th><td>Woman, by husband</td><td>None</td><td>Miscarriage (~5th month)</td><td class="n">5</td><td class="n">None</td><td class="n">None</td><td>Death (7)</td></tr>
+    <tr><th scope="row"><a href="/sources/hippocratic-corpus/epidemics/epid-iii-case-12">XII</a></th><td>Woman (~17)</td><td>Landmark</td><td>First, painful delivery</td><td class="n">4, 10</td><td class="n">None</td><td class="n">None</td><td>Death (14)</td></tr>
+  </tbody>
+</table>
+</div>
+
+### 5.1 Environment and the patient
+
+- **No case mentions a season, the weather, a wind or water.** The Season
+  category, looked for in all twelve, is empty. Every “cold” and “hot” in
+  the cases describes the patient’s body.
+- **One case names a city** (Case IV, “in Thasos”). The rest are placed by a
+  landmark, a house or a lodging, or not at all.
+- **Eight cases give an antecedent, and none is environmental.** Two are drink
+  (IV, V), one is exertion beyond the patient’s habit (VIII), three are a
+  birth or miscarriage (X, XI, XII), one is food, given on other people’s
+  word (VI), and one is unnamed (III, “From some exciting cause”). These are
+  the variables of a single person’s way of life, the “custom, mode of life,
+  practices and ages of each patient” of Epid. I 23, not the weather of
+  AWP 10.
+- **Two cases name a disease** (VII angina; IX Jones’s “inflammation of the
+  upper bowel”). The other ten describe signs and never name the illness.
+- **Outcomes:** three recoveries (I, III, V) and nine deaths. All six women
+  die, three of them after a birth or miscarriage. Four of the six men are
+  named; none of the women is, and each is identified through a father, a
+  husband, a household, a lodging or her disease.
+- **Treatment** appears once (a suppository, III), and a judgement about
+  treatment once (“It was no longer possible to do her any good”, IX).
+- **Eight cases have a retrospective summary** (I, II, V, VI, IX, X, XI, XII),
+  and two (VI and IX) are written entirely as one. The day-by-day form is
+  how the cases are set out, but they were written up once the outcome was
+  known.
+
+### 5.2 Critical days: the cases against Epid. I 26
+
+Epid. I 26 lists the critical days for illnesses with even exacerbations
+(4, 6, 8, 10, 14, 20, 24, 30, 40, 60, 80, 120) and with odd ones (3, 5, 7, 9,
+11, 17, 21, 27, 31), and warns that crises “on other days than the above”
+bring relapses and may be fatal. The cases give 17 dated crises and deaths:
+
+<div class="table-scroll">
+<table class="claims-table case-summary-table">
+  <caption>Dated crises and deaths against the critical days of Epid. I 26, with <em>Prognostic</em> for comparison</caption>
+  <thead>
+    <tr><th scope="col">Case</th><th scope="col">Event</th><th scope="col">Day</th><th scope="col">On an Epid. I 26 list?</th><th scope="col">Parity rule</th><th scope="col">On <em>Prognostic</em>’s list?*</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">I</th><td>Crisis</td><td class="n">10</td><td>Yes (even)</td><td>Not testable (mixed)</td><td>No</td></tr>
+    <tr><th scope="row">II</th><td>Crisis (implied)</td><td class="n">14</td><td>Yes (even)</td><td>Holds</td><td>Yes</td></tr>
+    <tr><th scope="row">II</th><td>Crisis</td><td class="n">20</td><td>Yes (even)</td><td>Holds</td><td>Yes</td></tr>
+    <tr><th scope="row">II</th><td>Death</td><td class="n">27</td><td>Yes (odd)</td><td>Fails</td><td>No</td></tr>
+    <tr><th scope="row">III</th><td>Crisis (implied)</td><td class="n">11</td><td>Yes (odd)</td><td>Not testable</td><td>Yes</td></tr>
+    <tr><th scope="row">III</th><td>Crisis</td><td class="n">40</td><td>Yes (even)</td><td>Not testable</td><td>Yes</td></tr>
+    <tr><th scope="row">IV</th><td>Death</td><td class="n">5</td><td>Yes (odd)</td><td>Fails</td><td>No</td></tr>
+    <tr><th scope="row">V</th><td>Crisis</td><td class="n">7</td><td>Yes (odd)</td><td>Holds</td><td>Yes</td></tr>
+    <tr><th scope="row">V</th><td>Crisis</td><td class="n">17</td><td>Yes (odd)</td><td>Holds</td><td>Yes</td></tr>
+    <tr><th scope="row">V</th><td>Crisis</td><td class="n">20</td><td>Yes (even)</td><td>Fails</td><td>Yes</td></tr>
+    <tr><th scope="row">VI</th><td>Crisis</td><td class="n">6</td><td>Yes (even)</td><td>Not testable</td><td>No</td></tr>
+    <tr><th scope="row">VI</th><td>Death</td><td class="n">18 or 19</td><td><strong>No</strong></td><td>Not testable</td><td>No</td></tr>
+    <tr><th scope="row">VII</th><td>Death</td><td class="n">5</td><td>Yes (odd)</td><td>Fails</td><td>No</td></tr>
+    <tr><th scope="row">VIII</th><td>Death</td><td class="n">7</td><td>Yes (odd)</td><td>Fails</td><td>Yes</td></tr>
+    <tr><th scope="row">X</th><td>Death</td><td class="n">7</td><td>Yes (odd)</td><td>Not testable</td><td>Yes</td></tr>
+    <tr><th scope="row">XI</th><td>Death</td><td class="n">7</td><td>Yes (odd)</td><td>Holds</td><td>Yes</td></tr>
+    <tr><th scope="row">XII</th><td>Death</td><td class="n">14</td><td>Yes (even)</td><td>Holds</td><td>Yes</td></tr>
+  </tbody>
+</table>
+</div>
+
+\* *Prognostic* 20 as translated by Adams (Perseus TEI): the 4th, 7th, 11th,
+14th, 17th and 20th days, then the 34th, 40th and 60th, with the warning that
+none “can be truly calculated by whole days”. [PLACEHOLDER: check this list
+against Jones’s translation of *Prognostic* (Loeb vol. II, 1923) before relying
+on it.]
+
+- **16 of the 17 events fall on an Epid. I 26 list.** This is a weak test for
+  the early days, because every day from the 3rd to the 11th is on one list
+  or the other. It is a real test after day 11: only 9 of the 29 days from the
+  12th to the 40th are listed, yet 7 of the 8 later events fall on them (II 14,
+  20, 27; III 40; V 17, 20; XII 14). The one exception is the death in Case
+  VI, on day 18 or 19, and it fits the warning in Epid. I 26 that crises on
+  other days may be fatal. Without the two implied crises the count is 14 of 15.
+- **The parity rule holds less well.** Where it can be tested, crises agree
+  with the parity of the exacerbations 4 times out of 5, but deaths only 2
+  times out of 6. Two deaths (IV, VII) come the day after an exacerbation on
+  an even day.
+- **Crises on listed days still relapse.** Four of the five cases with a
+  crisis relapse or worsen after their first crisis (II, III, V, VI), although
+  each of those crises fell on a listed day. The fifth (I) has an abscession
+  forty days later. Epid. I 26 doesn’t say that crises on listed
+  days are final, so this is not a contradiction, but the list alone would
+  not have predicted these courses.
+- **The writer doesn’t force the days.** Several events are dated only
+  approximately (“About the eleventh day”, “About the seventeenth day there
+  was a relapse”, “About the twenty-ninth day”), and *Prognostic* itself says
+  the periods cannot be counted in whole days.
+- *Prognostic*’s stricter list fits fewer of the events: 11 of 17, made up of
+  5 of the 9 up to day 11 and 6 of the 8 after it. Because it skips most of
+  the early days, it can be tested where Epid. I 26 cannot. Four events fall
+  on the 7th day, which is on its list, and four on the 5th, 6th or 10th, which
+  are not.
+
+### 5.3 The cases and Constitution 4
+
+The first series stands immediately before Constitution 4, but the cases do
+not consistently look like its year. Some of the fatal cases share its
+details:
+
+- the “crude, thin, copious stools” of its ardent fevers (Case X; [ch. 6](/sources/hippocratic-corpus/epidemics/constitution-4#ch-6));
+- bowels disordered “with shivering fits” (Case XII; [ch. 12](/sources/hippocratic-corpus/epidemics/constitution-4#ch-12));
+- coma without much thirst, and an exacerbation on an even day (Case II; ch. 6);
+- a family tendency to consumption (Case VI; [ch. 13](/sources/hippocratic-corpus/epidemics/constitution-4#ch-13));
+- throat disease (Case VII; [ch. 3](/sources/hippocratic-corpus/epidemics/constitution-4#ch-3), [5](/sources/hippocratic-corpus/epidemics/constitution-4#ch-5)).
+
+But Constitution 4 says that its year’s illnesses showed “obscurity of crisis,
+or absence of crisis”, that “Sweats portended no crisis” (ch. 12), and that its
+ardent fevers had no “usual critical abscessions” (ch. 6). The three
+recoveries (I, III, V) end in clear crises with sweating, and Case I in a
+critical abscession. Only Case IV is set in a named place, and Constitution 4
+names none. Nothing in the cases places them in Constitution 4’s year, and the
+three recoveries cut against it. [PLACEHOLDER: check what Jones,
+Lichtenthaeler and Deichgräber say about whether the first series belongs to
+the year of the Book III constitution.]
+
+## 6. What this tells us
+
+Read one at a time, the twelve cases give AWP’s seasonal theory nothing to
+work with. No case mentions a season, the weather, a wind or water, and only
+one names a city. When the writer gives a reason for an illness, it is
+something the patient did or went through: drinking, exertion beyond his
+habit, a miscarriage or a hard delivery, or (on other people’s word) grapes.
+These belong to the “mode of life” of one person (AWP 1; Epid. I 23), not to
+the “constitution of the seasons”. If the cases connect with the environment
+at all, they do so only through a constitution, and the connection to
+Constitution 4 is itself weak. Some fatal cases repeat its signs almost word
+for word, but the three recoveries come to clear crises with sweating and an
+abscession, which that year, by its own account, did not produce. Where the
+cases do meet a theory, it is the *Epidemics*’ own theory of critical days.
+Sixteen of the seventeen dated crises and deaths fall on the days listed in
+Epid. I 26, including seven of the eight after the eleventh day, when fewer
+than a third of those days are listed. The parity rule fits much less well,
+especially for deaths, and the writer dates several events only “about” a
+day rather than rounding them to the list. This does not show which way the
+influence ran. A list of critical days could have been read off records like
+these, or records could have been kept with such a list in mind, and the
+close fit is what either account would predict (the same asymmetry noted in
+Findings 2.3). What it does show is that, at the level of the individual
+case, the “evidence or illustration” question is about prognosis and the
+course of an illness, not about the environment. In form, these records are
+day counts, signs read in sequence, and an outcome, and they look less like
+raw material for an environmental theory than for a prognostic one. That is
+the relationship Lichtenthaeler argued for between the case histories and
+*Prognostic*, and it is the comparison to test next.
+
+## 7. Limits and next steps
+
+- **Preliminary.** The marks, records and counts are Claude’s first pass and
+  have not been checked by the author. The counts rest on twelve cases and
+  seventeen dated events, and they are tallies, not statistics.
+- **Rules that shape the counts.** Implied crises (II 14, III 11) are a
+  judgement; the counts without them are given above. Deaths are treated as
+  crises, as Epid. I 26 allows. Only Jones’s word “exacerbation” counts as an
+  exacerbation. Case VI’s death day depends on how the writer counts.
+- **Translation.** Everything is read in Jones’s English, with the Greek
+  checked only for the terms noted in the records (παροξύνω, πρόφασις,
+  κυναγχική, εἰλεώδεα, παρὰ τὸ ἔθος).
+- **Next:** get Jones’s *Prognostic* and test the cases’ signs and days
+  against it (method B in section 2); apply the same scheme to the fourteen
+  cases of *Epidemics* I, several of whose patients are named in Constitution 3
+  (Philiscus, Silenus, Hermippus of Clazomenae; see Findings 3.4), which makes them a better test
+  of how a case sits inside its constitution; and read Lichtenthaeler’s
+  commentary on these twelve cases against the records here.

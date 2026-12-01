@@ -380,6 +380,48 @@ epigraphic record of dream healing.
   in the commentary.)
 - Case-history pages go in the same collection with `kind: case`.
 
+## Case histories (Epid. III, first series)
+
+Added 2026-11-30 at the author's request ("ensure that all of the 12 Case
+Histories from Epidemics are on the website", then design and apply an
+annotation scheme). This overrides the earlier "3–4 cases, not coded" scope
+for these twelve; don't extend it to other series without being asked.
+
+- **Pages:** `src/content/corpus/epid-iii-case-1.md` … `-12.md`
+  (`kind: case`, label "Case I"…"Case XII", order 101–112), one passage
+  each (chapter = case number, `#ch-N`). Text from
+  `python scripts/extract-jones.py epidemics 3.1 N`. The script's
+  `CASE_DASH_FIXES` restores Case VII's two dropped dashes (checked against
+  the Perseus reader for all twelve; no others). Loeb pages from the TEI,
+  with the usual verify placeholder. `sourceUrl` is the per-case reader URL
+  (`…book%3D3%3Achapter%3D1%3Asection%3DN`).
+- **Method page:** `/case-histories` (`src/pages/case-histories.mdx`):
+  options considered, the chosen scheme, the rules, cross-case tables, the
+  analysis paragraph, limits. Linked from the Sources page's case group, not
+  from the nav. Everything there and on the twelve pages is **Claude's
+  preliminary annotation, not reviewed by the author** (a placeholder at the
+  top of the page says so). Findings 3.4 was not touched.
+- **Scheme (method D):** key = Season or weather (bold, shared `season` id;
+  no marks in any case), Patient, Setting, Antecedent, Exacerbation,
+  "Crisis, relapse, intermission, death" (`.hl--patient/setting/antecedent/
+  exacerbation/course`, colours reused from the author's palette, not from
+  a PDF). Exacerbation and course marks are lexical (every occurrence of
+  the word); patient, setting and antecedent are phrases chosen by the
+  rules on the method page. Signs are deliberately unmarked.
+- **Case record:** each page's body is a 14-field table (`.case-record`) in
+  fixed order (see the method page, section 4). Quotes in it were checked
+  by script against Jones's text and Constitution 4.
+- The pages were generated once by a scratch script; edit the Markdown
+  directly from now on. If a mark or record changes, recheck the counts in
+  the method page's tables (17 dated events; 16 on Epid. I 26's lists; 11
+  on *Prognostic*'s; parity: crises 4/5, deaths 2/6).
+- *Prognostic*'s critical days on the method page come from **Adams**'s
+  translation (Perseus `tlg0627.tlg003.perseus-eng2`), flagged with a
+  placeholder until checked against Jones (Loeb vol. II).
+- Lichtenthaeler (1994) is cited by title only, from the reviews by Lloyd
+  (*Isis* 86.3, 1995) and Grmek (*Revue d'histoire des sciences* 50.4,
+  1997) that the author supplied. Not in the bibliography yet.
+
 ## AWP pages
 
 - **Edition:** Jones's Loeb translation, English only: `Aer.` in Perseus

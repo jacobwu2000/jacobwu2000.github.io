@@ -427,6 +427,9 @@ code {
 /* Constitution vs. AWP comparison tables (constitution pages). Yes/No
    colours are the author's Google Docs fills (Argument PDF). */
 .comparison-table { min-width: 44rem; }
+/* Case record on each case-history page: one row per field. */
+.case-record tbody th { text-align: left; color: var(--color-ink); width: 11rem; }
+.case-summary-table td.n { text-align: center; }
 .comparison-table th,
 .comparison-table td { vertical-align: middle; }
 .comparison-table thead th { white-space: normal; }
@@ -826,6 +829,15 @@ code {
 .hl--case-f-cond { background: #d9d2e9; }
 .hl--case-f-prog { background: #b4a7d6; }
 .hl--crisis { background: #d5a6bd; }
+/* Case histories (Epid. III, first series; scheme on /case-histories).
+   Claude's key, not from an author's PDF: the colours are reused from the
+   author's Google Docs palette above, and the author may change them.
+   `season` (bold) is shared with the constitution pages. */
+.hl--patient { background: #fff2cc; }
+.hl--setting { background: #cfe2f3; }
+.hl--antecedent { background: #d9ead3; }
+.hl--exacerbation { background: #fce5cd; }
+.hl--course { background: #d5a6bd; }
 .passage:target { background: var(--color-scholarly-tint); border-radius: var(--radius); }
 
 .citation {
