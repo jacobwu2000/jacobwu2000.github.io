@@ -217,6 +217,24 @@ epigraphic record of dream healing.
     and added placeholders in 1.1 (cite for the grouping of the books),
     1.3 (unread core works), 2.2 (Greek and the title) and 3.3.2
     (κατάστασις).
+  - **3.4 case-history analysis** (2026-11-30, at the author's request:
+    "add a summary of all the relevant points from my analysis of the Case
+    Histories in the apt section of the Findings page"). Claude drafted
+    3.4.1–3.4.6 after the author's two existing 3.4 paragraphs (Epid. I
+    names), replacing the "[analysis of the 3-4 cases]" placeholder, with a
+    placeholder marking it as Claude's draft for review. Sections: the cases
+    read; cases and AWP (seasons, place, mode of life and AWP 2's πάγκοινα
+    vs ἴδια … ἐκ μεταβολῆς τῆς διαίτης, women, patient types, disease names,
+    mechanism); cases and the constitutions (division of labour; link to
+    Constitution 4 for and against); cases and Epid. I 26 / I 11 (critical
+    days, parity, coction signs in all 3 recoveries and no deaths); cases and
+    *Prognostic* (Lichtenthaeler vs Lloyd; Adams readings flagged); a table
+    applying the 2.3 criteria, and a three-layer synthesis. Knock-on edits
+    to keep the page consistent: the 2.1 table row (twelve cases), 2.4
+    step 4, one sentence of 4.1 ("still open" → the preliminary reading),
+    and 4.2 "A small corpus". The heading keeps "[WIP]". Bibliography
+    gained `lichtenthaeler-1994` (not consulted, placeholder),
+    `lloyd-1995` and `grmek-1997` (the reviews the author supplied).
   - **AI Usage Disclosure** (h2 at the end, not in the "On this page" list; 2026-10-11, at the
     author's request, wording theirs): AI's primary use was building the
     site and transferring the findings to it; it was also used to edit
@@ -400,7 +418,8 @@ for these twelve; don't extend it to other series without being asked.
   analysis paragraph, limits. Linked from the Sources page's case group, not
   from the nav. Everything there and on the twelve pages is **Claude's
   preliminary annotation, not reviewed by the author** (a placeholder at the
-  top of the page says so). Findings 3.4 was not touched.
+  top of the page says so). Findings 3.4 summarizes it (see "3.4
+  case-history analysis" under Findings).
 - **Scheme (method D):** key = Season or weather (bold, shared `season` id;
   no marks in any case), Patient, Setting, Antecedent, Exacerbation,
   "Crisis, relapse, intermission, death" (`.hl--patient/setting/antecedent/
@@ -420,7 +439,8 @@ for these twelve; don't extend it to other series without being asked.
   placeholder until checked against Jones (Loeb vol. II).
 - Lichtenthaeler (1994) is cited by title only, from the reviews by Lloyd
   (*Isis* 86.3, 1995) and Grmek (*Revue d'histoire des sciences* 50.4,
-  1997) that the author supplied. Not in the bibliography yet.
+  1997) that the author supplied. All three are in the bibliography
+  (`lichtenthaeler-1994` with a "not yet consulted" placeholder).
 
 ## AWP pages
 
