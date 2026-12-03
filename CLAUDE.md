@@ -221,8 +221,9 @@ epigraphic record of dream healing.
     "add a summary of all the relevant points from my analysis of the Case
     Histories in the apt section of the Findings page"). Claude drafted
     3.4.1–3.4.6 after the author's two existing 3.4 paragraphs (Epid. I
-    names), replacing the "[analysis of the 3-4 cases]" placeholder, with a
-    placeholder marking it as Claude's draft for review. Sections: the cases
+    names), replacing the "[analysis of the 3-4 cases]" placeholder. The
+    author reviewed and approved it on 2026-12-02 (the "drafted by Claude"
+    placeholder was removed then); edit only on request. Sections: the cases
     read; cases and AWP (seasons, place, mode of life and AWP 2's πάγκοινα
     vs ἴδια … ἐκ μεταβολῆς τῆς διαίτης, women, patient types, disease names,
     mechanism); cases and the constitutions (division of labour; link to
@@ -416,9 +417,10 @@ for these twelve; don't extend it to other series without being asked.
 - **Method page:** `/case-histories` (`src/pages/case-histories.mdx`):
   options considered, the chosen scheme, the rules, cross-case tables, the
   analysis paragraph, limits. Linked from the Sources page's case group, not
-  from the nav. Everything there and on the twelve pages is **Claude's
-  preliminary annotation, not reviewed by the author** (a placeholder at the
-  top of the page says so). Findings 3.4 summarizes it (see "3.4
+  from the nav. Everything there, on the twelve pages and in Findings 3.4
+  was drafted by Claude and **reviewed and approved by the author on
+  2026-12-02**; the "not yet reviewed" placeholders on /case-histories and
+  in Findings 3.4 were removed then. Findings 3.4 summarizes it (see "3.4
   case-history analysis" under Findings).
 - **Scheme (method D):** key = Season or weather (bold, shared `season` id;
   no marks in any case), Patient, Setting, Antecedent, Exacerbation,
@@ -434,6 +436,15 @@ for these twelve; don't extend it to other series without being asked.
   directly from now on. If a mark or record changes, recheck the counts in
   the method page's tables (17 dated events; 16 on Epid. I 26's lists; 11
   on *Prognostic*'s; parity: crises 4/5, deaths 2/6).
+- **Word copy for review** (2026-12-01): "Case Histories - changes for
+  review (2026-12-01).docx" in the author's Downloads, 33 pp. It has Part 1
+  (Findings edits outside 3.4, before/after), 2 (Findings 3.4), 3 (new
+  bibliography entries), 4 (/case-histories) and 5 (the twelve case pages:
+  synopsis, highlighted text, record). Built from `dist/` HTML (highlights
+  and yellow placeholders inlined, links absolute) by a scratch script,
+  converted with LibreOffice ("HTML (StarWriter)" → docx), then one
+  numbering.xml element-order fix so it passes the docx schema check. Not
+  kept in the repo; regenerate rather than edit by hand.
 - *Prognostic*'s critical days on the method page come from **Adams**'s
   translation (Perseus `tlg0627.tlg003.perseus-eng2`), flagged with a
   placeholder until checked against Jones (Loeb vol. II).
